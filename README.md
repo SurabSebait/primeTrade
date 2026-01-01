@@ -8,13 +8,13 @@ This project analyzes how different market sentiment regimes affect trader behav
 
 ## 📊 Dataset Information
 
-### Trading Data (`historical_data (1).csv`)
+### Trading Data (`historical_data_final.csv`)
 - **Columns**: `account`, `symbol`, `execution price`, `size`, `side`, `time`, `start position`, `event`, `closedPnL`, `leverage`, etc.
 - **Source**: Hyperliquid historical trading records
 - **Time Range**: Timestamps in milliseconds
 - **Key Metrics**: PnL, position sizes, leverage usage, trading sides
 
-### Market Sentiment Data (`fear_greed_index (1).csv`)
+### Market Sentiment Data (`fear_greed_indexs.csv`)
 - **Columns**: `Date`, `Fear_Greed_Index`, `Classification`
 - **Source**: Fear & Greed Index historical data
 - **Classifications**: `extreme fear`, `fear`, `neutral`, `greed`, `extreme greed`
